@@ -1,4 +1,4 @@
-ARG CADDY_VERSION=2.11.9
+ARG CADDY_VERSION=ull
 
 # Builder
 FROM caddy:${CADDY_VERSION}-builder-alpine AS builder
